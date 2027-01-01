@@ -10,6 +10,7 @@ build/
 *.elf
 *.xsa
 .Xil/
+vivado_featurestore.json
 
 # Compiled host binaries & Python cache
 sw/scope_net_server
