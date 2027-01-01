@@ -1,0 +1,19 @@
+# Vivado / Vitis build artifacts
+build/
+*.jou
+*.log
+*.str
+*.dcp
+*.bit
+*.bin
+*.BIN
+*.elf
+*.xsa
+.Xil/
+
+# Compiled host binaries & Python cache
+sw/scope_net_server
+*.o
+__pycache__/
+*.pyc
+.DS_Store
